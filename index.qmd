@@ -19,7 +19,7 @@ format: html
 
 # Hi, I’m Emmy
 
-I’m a junior **engineering major at Harvey Mudd College** with interests spanning **mechanical, materials, electrical, and systems engineering**. I’m especially interested in roles that combine **hands-on testing, data-driven design, and sustainable engineering solutions**.
+I’m a senior **engineering major at Harvey Mudd College** with interests spanning **mechanical, materials, electrical, and systems engineering**. I’m especially interested in roles that combine **hands-on testing, data-driven design, and sustainable engineering solutions**.
 
 Although I’m still exploring which discipline I want to specialize in, I know that I want my work to **positively impact the natural environment** and contribute to long-term sustainability.
 
