@@ -19,17 +19,11 @@ format: html
 
 # Hi, I’m Emmy
 
-I’m a senior **engineering major at Harvey Mudd College** with interests spanning **mechanical, materials, electrical, and systems engineering**. I’m especially interested in roles that combine **hands-on testing, data-driven design, and sustainable engineering solutions**.
+I'm a senior Engineering student at Harvey Mudd College with a passion for mechanical engineering, particularly dynamics, mechanical design, and solving complex technical challenges.
 
-Although I’m still exploring which discipline I want to specialize in, I know that I want my work to **positively impact the natural environment** and contribute to long-term sustainability.
+I enjoy applying engineering principles to challenging problems, developing creative solutions, and turning ideas into practical designs. I'm especially interested in opportunities that allow me to combine analytical problem-solving with hands-on engineering and design.
 
-This portfolio highlights a selection of my academic, research, and design projects, including:
-
-- Autonomous robotic systems  
-- Machine shop manufacturing  
-- 3D printing & CAD   
-- Materials research on compositionally-complex alloys  
-- Experimental instrumentation & data analysis  
+As I approach graduation, I'm looking forward to starting my career in a full-time engineering role where I can contribute to innovative projects, continue learning, and grow as an engineer.
 
 <div style="margin-top: 15px; margin-bottom: 20px;">
 <a href="projects/" class="btn btn-primary btn-lg">View My Projects</a>
