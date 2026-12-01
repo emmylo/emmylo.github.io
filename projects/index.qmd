@@ -7,6 +7,8 @@ links:
       text: Automated Surface Vehicle 
       
 ---
+# 2026
+[Creating a PLC Demonstration System to Onboard New Electricians](Palo-Alto-Internship/)
 
 # 2025
 [Researching Compositionally-Complex Lead-Free Bronze Alloys for Bushings and Bearings](Bassman-Research/)

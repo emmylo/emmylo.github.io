@@ -1,0 +1,8 @@
+---
+title: "Creating a PLC Demonstration System to Onboard New Electricians"
+description: "City of Palo Alto: Regional Water Quality Control Plant"
+---
+
+##
+
+Automation Engineering Intern
